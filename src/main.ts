@@ -10,11 +10,13 @@ links.forEach((item, index) => {
   a.href = item.url;
   a.rel = 'noopener';
   a.innerHTML = `
+    <img class="card__icon" alt="" width="44" height="44" />
     <span class="card__text">
       <span class="card__title"></span>
       <span class="card__desc"></span>
     </span>
     <span class="card__arrow" aria-hidden="true">↗</span>`;
+  a.querySelector<HTMLImageElement>('.card__icon')!.src = item.icon;
   a.querySelector('.card__title')!.textContent = item.title;
   a.querySelector('.card__desc')!.textContent = item.description;
 
