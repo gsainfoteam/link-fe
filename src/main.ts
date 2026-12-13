@@ -19,6 +19,12 @@ links.forEach((item, index) => {
   a.querySelector<HTMLImageElement>('.card__icon')!.src = item.icon;
   a.querySelector('.card__title')!.textContent = item.title;
   a.querySelector('.card__desc')!.textContent = item.description;
+  if (item.isNew) {
+    const badge = document.createElement('span');
+    badge.className = 'card__badge';
+    badge.textContent = 'NEW';
+    a.appendChild(badge);
+  }
 
   a.addEventListener('click', async (e) => {
     const props = { link_id: item.id, link_url: item.url, position: index + 1 };
