@@ -20,10 +20,10 @@ links.forEach((item, index) => {
   a.querySelector<HTMLImageElement>('.card__icon')!.src = item.icon;
   a.querySelector('.card__title')!.textContent = item.title;
   a.querySelector('.card__desc')!.textContent = item.description;
-  if (item.isNew) {
+  if (item.badge) {
     const badge = document.createElement('span');
     badge.className = 'card__badge';
-    badge.textContent = 'NEW';
+    badge.textContent = item.badge;
     a.appendChild(badge);
   }
 

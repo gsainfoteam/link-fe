@@ -5,6 +5,7 @@ import bbunIcon from './assets/services/bbun.svg';
 import blogIcon from './assets/services/blog.svg';
 import cafeIcon from './assets/services/cafe.svg';
 import tacoIcon from './assets/services/taco.svg';
+import icarusIcon from './assets/services/icarus.svg';
 import recruitIcon from './assets/services/recruit.svg';
 
 export type LinkItem = {
@@ -15,8 +16,8 @@ export type LinkItem = {
   url: string;
   icon: string;
   highlight?: boolean;
-  /** 새로 올라온 항목에 NEW 뱃지를 붙인다 */
-  isNew?: boolean;
+  /** 카드 왼쪽 위에 붙는 뱃지 문구 (예: NEW, UP!) */
+  badge?: string;
 };
 
 export const links: LinkItem[] = [
@@ -26,7 +27,7 @@ export const links: LinkItem[] = [
     description: '인포팀 블로그 글',
     url: 'https://blog.gistory.me/article/435365ea-27df-808b-a765-ce7554b757ed/%EC%9D%B8%ED%8F%AC%ED%8C%80%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%93%A4%EC%9D%80%20%EC%B9%B4%ED%8E%98%20%EC%96%B4%EB%94%94%EA%B0%80',
     icon: cafeIcon,
-    isNew: true,
+    badge: 'NEW',
   },
   {
     id: 'blog-heytaco',
@@ -34,7 +35,15 @@ export const links: LinkItem[] = [
     description: '인포팀 블로그 글',
     url: 'https://blog.gistory.me/article/8d173f54-db60-41d0-914d-7adc8933873a/%ED%8F%AC%ED%8F%AC%EC%95%BC%20%F0%9F%8C%AE%ED%95%B4~%20%EC%9D%B8%ED%8F%AC%ED%8C%80%20HeyTaco%20%EB%AC%B8%ED%99%94%20%EB%8F%84%EC%9E%85%EA%B8%B0',
     icon: tacoIcon,
-    isNew: true,
+    badge: 'NEW',
+  },
+  {
+    id: 'blog-icarus',
+    title: 'icarus: Cloud를 손에 잡으려다 추락한 자들',
+    description: '인포팀 블로그 글',
+    url: 'https://blog.gistory.me/article/1d8365ea-27df-80ad-b4d7-efbb0910d7cb/icarus:%20Cloud%EB%A5%BC%20%EC%86%90%EC%97%90%20%EC%9E%A1%EC%9C%BC%EB%A0%A4%EB%8B%A4%20%EC%B6%94%EB%9D%BD%ED%95%9C%20%EC%9E%90%EB%93%A4',
+    icon: icarusIcon,
+    badge: 'UP!',
   },
   { id: 'ziggle', title: '지글', description: '학교 공지를 한곳에서', url: 'https://ziggle.gistory.me', icon: ziggleIcon },
   { id: 'pot-g', title: '팟쥐', description: '같이 택시 탈 사람 모집', url: 'https://pot-g.gistory.me', icon: potgIcon },
