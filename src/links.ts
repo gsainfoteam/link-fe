@@ -3,6 +3,8 @@ import potgIcon from './assets/services/pot-g.svg';
 import chatbotIcon from './assets/services/chatbot.svg';
 import bbunIcon from './assets/services/bbun.svg';
 import blogIcon from './assets/services/blog.svg';
+import cafeIcon from './assets/services/cafe.svg';
+import tacoIcon from './assets/services/taco.svg';
 import recruitIcon from './assets/services/recruit.svg';
 
 export type LinkItem = {
@@ -21,6 +23,20 @@ export const links: LinkItem[] = [
   { id: 'chatbot', title: 'GIST 챗봇', description: 'GIST 학생들을 위한 챗봇', url: 'https://chatbot.gistory.me', icon: chatbotIcon },
   { id: 'bbun', title: '뻔라인스케이팅', description: '뻔선뻔후 찾기 서비스', url: 'https://bbun.gistory.me', icon: bbunIcon },
   { id: 'blog', title: 'INFOTEAM 블로그', description: '만든 이야기와 기술 기록', url: 'https://blog.gistory.me', icon: blogIcon },
+  {
+    id: 'blog-cafe',
+    title: '(인포팀 개발자들은) 카페 어디가',
+    description: '인포팀 블로그 글',
+    url: 'https://blog.gistory.me/article/435365ea-27df-808b-a765-ce7554b757ed/%EC%9D%B8%ED%8F%AC%ED%8C%80%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%93%A4%EC%9D%80%20%EC%B9%B4%ED%8E%98%20%EC%96%B4%EB%94%94%EA%B0%80',
+    icon: cafeIcon,
+  },
+  {
+    id: 'blog-heytaco',
+    title: '포포야 🌮해~ HeyTaco 문화 도입기',
+    description: '인포팀 블로그 글',
+    url: 'https://blog.gistory.me/article/8d173f54-db60-41d0-914d-7adc8933873a/%ED%8F%AC%ED%8F%AC%EC%95%BC%20%F0%9F%8C%AE%ED%95%B4~%20%EC%9D%B8%ED%8F%AC%ED%8C%80%20HeyTaco%20%EB%AC%B8%ED%99%94%20%EB%8F%84%EC%9E%85%EA%B8%B0',
+    icon: tacoIcon,
+  },
   {
     id: 'recruit',
     title: '리크루팅 지원하기',
