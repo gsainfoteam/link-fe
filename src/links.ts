@@ -25,8 +25,7 @@ export const links: LinkItem[] = [
     id: 'recruit',
     title: '리크루팅 지원하기',
     description: '함께 만들 팀원을 찾습니다',
-    // TODO: 실제 Notion 설문 링크로 교체
-    url: 'https://www.notion.so/TODO-recruit-survey',
+    url: 'https://infoteam-rulrudino.notion.site/13c365ea27df80f28cc8e46e3d8ec84e?pvs=105',
     icon: recruitIcon,
     highlight: true,
   },
