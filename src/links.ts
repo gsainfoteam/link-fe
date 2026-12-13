@@ -17,9 +17,9 @@ export type LinkItem = {
 
 export const links: LinkItem[] = [
   { id: 'ziggle', title: '지글', description: '학교 공지를 한곳에서', url: 'https://ziggle.gistory.me', icon: ziggleIcon },
-  { id: 'pot-g', title: 'pot-g', description: '앱 설치하고 같이 먹을 사람 찾기', url: 'https://pot-g.gistory.me', icon: potgIcon },
+  { id: 'pot-g', title: '팟쥐', description: '같이 택시 탈 사람 모집', url: 'https://pot-g.gistory.me', icon: potgIcon },
   { id: 'chatbot', title: 'GIST 챗봇', description: 'GIST 학생들을 위한 챗봇', url: 'https://chatbot.gistory.me', icon: chatbotIcon },
-  { id: 'bbun', title: '뻔라인스케이팅', description: '뻔 서비스', url: 'https://bbun.gistory.me', icon: bbunIcon },
+  { id: 'bbun', title: '뻔라인스케이팅', description: '뻔선뻔후 찾기 서비스', url: 'https://bbun.gistory.me', icon: bbunIcon },
   { id: 'blog', title: 'INFOTEAM 블로그', description: '만든 이야기와 기술 기록', url: 'https://blog.gistory.me', icon: blogIcon },
   {
     id: 'recruit',
