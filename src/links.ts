@@ -50,3 +50,13 @@ export const links: LinkItem[] = [
     highlight: true,
   },
 ];
+
+/** 외부로 나가는 링크에 붙는 UTM. 도착한 서비스 쪽 분석에서 이 페이지 유입을 구분하기 위함 */
+export function withUtm(item: LinkItem): string {
+  const url = new URL(item.url);
+  url.searchParams.set('utm_source', 'infoteam_link');
+  url.searchParams.set('utm_medium', 'link_page');
+  url.searchParams.set('utm_campaign', 'link_in_bio');
+  url.searchParams.set('utm_content', item.id);
+  return url.toString();
+}

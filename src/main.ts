@@ -1,13 +1,14 @@
 import './style.css';
 import { trackLinkClicked } from './analytics';
-import { links } from './links';
+import { links, withUtm } from './links';
 
 const nav = document.getElementById('links')!;
 
 links.forEach((item, index) => {
   const a = document.createElement('a');
   a.className = item.highlight ? 'card card--highlight' : 'card';
-  a.href = item.url;
+  const href = withUtm(item);
+  a.href = href;
   a.rel = 'noopener';
   a.innerHTML = `
     <img class="card__icon" alt="" width="44" height="44" />
@@ -35,7 +36,7 @@ links.forEach((item, index) => {
     }
     e.preventDefault();
     await trackLinkClicked(props);
-    window.location.href = item.url;
+    window.location.href = href;
   });
 
   nav.appendChild(a);
