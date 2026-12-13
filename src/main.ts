@@ -1,0 +1,34 @@
+import './style.css';
+import { trackLinkClicked } from './analytics';
+import { links } from './links';
+
+const nav = document.getElementById('links')!;
+
+links.forEach((item, index) => {
+  const a = document.createElement('a');
+  a.className = item.highlight ? 'card card--highlight' : 'card';
+  a.href = item.url;
+  a.rel = 'noopener';
+  a.innerHTML = `
+    <span class="card__text">
+      <span class="card__title"></span>
+      <span class="card__desc"></span>
+    </span>
+    <span class="card__arrow" aria-hidden="true">↗</span>`;
+  a.querySelector('.card__title')!.textContent = item.title;
+  a.querySelector('.card__desc')!.textContent = item.description;
+
+  a.addEventListener('click', async (e) => {
+    const props = { link_id: item.id, link_url: item.url, position: index + 1 };
+    // 새 탭/창으로 열리는 클릭은 페이지가 남으므로 기다리지 않는다
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) {
+      void trackLinkClicked(props);
+      return;
+    }
+    e.preventDefault();
+    await trackLinkClicked(props);
+    window.location.href = item.url;
+  });
+
+  nav.appendChild(a);
+});
