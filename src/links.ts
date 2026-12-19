@@ -5,6 +5,7 @@ import bbunIcon from './assets/services/bbun.svg';
 import blogIcon from './assets/services/blog.svg';
 import cafeIcon from './assets/services/cafe.svg';
 import tacoIcon from './assets/services/taco.svg';
+import idpIcon from './assets/services/idp.svg';
 import icarusIcon from './assets/services/icarus.svg';
 import recruitIcon from './assets/services/recruit.svg';
 
@@ -23,6 +24,15 @@ export type LinkItem = {
 };
 
 export const links: LinkItem[] = [
+  {
+    id: 'blog-idp',
+    title: 'infoteam-idp와 OAuth2.1',
+    description: '인포팀 IdP의 OAuth 2.0→2.1 전환과 OpenID Connect',
+    url: 'https://blog.gistory.me/article/1ad365ea-27df-808c-828b-c36c864a2b16/infoteam-idp%EC%99%80%20OAuth2.1',
+    icon: idpIcon,
+    badge: 'UP!',
+    en: { title: 'infoteam-idp and OAuth 2.1', description: "Our IdP's move from OAuth 2.0 to 2.1, and OpenID Connect (Korean article)" },
+  },
   {
     id: 'blog-cafe',
     title: '(인포팀 개발자들은) 카페 어디가',
