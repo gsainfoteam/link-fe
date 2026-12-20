@@ -4,10 +4,15 @@ import { links, withUtm } from './links';
 import { applyStaticText, getLang, setLang, t } from './i18n';
 
 const nav = document.getElementById('links')!;
+const archiveNav = document.getElementById('archive')!;
+const archiveSection = document.getElementById('archive-section')!;
 
 function render() {
   nav.replaceChildren();
-  links.forEach((item, index) => {
+  archiveNav.replaceChildren();
+  // position은 화면 노출 순서(메인 → 지난 글) 기준으로 센다
+  const ordered = [...links.filter((l) => !l.archived), ...links.filter((l) => l.archived)];
+  ordered.forEach((item, index) => {
     const text = getLang() === 'en' && item.en ? item.en : item;
     const a = document.createElement('a');
     a.className = item.highlight ? 'card card--highlight' : 'card';
@@ -43,8 +48,10 @@ function render() {
       window.location.href = href;
     });
 
-    nav.appendChild(a);
+    (item.archived ? archiveNav : nav).appendChild(a);
   });
+  archiveSection.hidden = archiveNav.childElementCount === 0;
+  document.getElementById('archive-title')!.textContent = t('archive');
 }
 
 const langButton = document.getElementById('lang')!;

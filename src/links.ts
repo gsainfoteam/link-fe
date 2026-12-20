@@ -17,6 +17,8 @@ export type LinkItem = {
   url: string;
   icon: string;
   highlight?: boolean;
+  /** true면 메인 목록 대신 하단 '지난 글' 영역에 둔다 */
+  archived?: boolean;
   /** 카드 왼쪽 위에 붙는 뱃지 문구 (예: NEW, UP!) */
   badge?: string;
   /** 영어 표기. 없으면 한국어 title/description을 그대로 쓴다 */
@@ -24,6 +26,15 @@ export type LinkItem = {
 };
 
 export const links: LinkItem[] = [
+  {
+    id: 'blog-ziggle-push',
+    title: '2026년 9월 7일, 지글 모바일에서 다수의 알림이 발송 되었습니다',
+    description: '지글 모바일 알림 대량 발송 건의 경위와 대응',
+    url: 'https://blog.gistory.me/article/3d3365ea-27df-80f2-b05e-c73a181ba78a/2026%EB%85%84%209%EC%9B%94%207%EC%9D%BC,%20%EC%A7%80%EA%B8%80%20%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%97%90%EC%84%9C%20%EB%8B%A4%EC%88%98%EC%9D%98%20%EC%95%8C%EB%A6%BC%EC%9D%B4%20%EB%B0%9C%EC%86%A1%20%EB%90%98%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4',
+    icon: ziggleIcon,
+    badge: 'UP!',
+    en: { title: 'On September 7, 2026, Ziggle Mobile Sent Many Notifications', description: 'What happened with the mass notifications in Ziggle Mobile, and how we responded (Korean article)' },
+  },
   {
     id: 'blog-idp',
     title: 'infoteam-idp와 OAuth2.1',
@@ -51,15 +62,6 @@ export const links: LinkItem[] = [
     badge: 'NEW',
     en: { title: 'Giving Tacos 🌮 — Adopting HeyTaco Culture', description: 'Our Slack culture of praising each other with tacos (Korean article)' },
   },
-  {
-    id: 'blog-icarus',
-    title: 'icarus: Cloud를 손에 잡으려다 추락한 자들',
-    description: 'Lightsail에서 Kubernetes까지, 인프라 팀 이야기',
-    url: 'https://blog.gistory.me/article/1d8365ea-27df-80ad-b4d7-efbb0910d7cb/icarus:%20Cloud%EB%A5%BC%20%EC%86%90%EC%97%90%20%EC%9E%A1%EC%9C%BC%EB%A0%A4%EB%8B%A4%20%EC%B6%94%EB%9D%BD%ED%95%9C%20%EC%9E%90%EB%93%A4',
-    icon: icarusIcon,
-    badge: 'UP!',
-    en: { title: 'icarus: Those Who Fell Reaching for the Cloud', description: "From Lightsail to Kubernetes: the infra team's story (Korean article)" },
-  },
   { id: 'ziggle', title: '지글', description: '학교 공지를 한곳에서', url: 'https://ziggle.gistory.me', icon: ziggleIcon, en: { title: 'Ziggle', description: 'School notices in one place' } },
   { id: 'pot-g', title: '팟쥐', description: '같이 택시 탈 사람 모집', url: 'https://pot-g.gistory.me', icon: potgIcon, en: { title: 'Pot-G', description: 'Find people to share a taxi with' } },
   { id: 'chatbot', title: 'GIST 챗봇', description: 'GIST 학생들을 위한 챗봇', url: 'https://chatbot.gistory.me', icon: chatbotIcon, en: { title: 'GIST Chatbot', description: 'A chatbot for GIST students' } },
@@ -73,6 +75,15 @@ export const links: LinkItem[] = [
     icon: recruitIcon,
     highlight: true,
     en: { title: 'Apply to join us', description: "We're looking for teammates to build with" },
+  },
+  {
+    id: 'blog-icarus',
+    title: 'icarus: Cloud를 손에 잡으려다 추락한 자들',
+    description: 'Lightsail에서 Kubernetes까지, 인프라 팀 이야기',
+    url: 'https://blog.gistory.me/article/1d8365ea-27df-80ad-b4d7-efbb0910d7cb/icarus:%20Cloud%EB%A5%BC%20%EC%86%90%EC%97%90%20%EC%9E%A1%EC%9C%BC%EB%A0%A4%EB%8B%A4%20%EC%B6%94%EB%9D%BD%ED%95%9C%20%EC%9E%90%EB%93%A4',
+    icon: icarusIcon,
+    archived: true,
+    en: { title: 'icarus: Those Who Fell Reaching for the Cloud', description: "From Lightsail to Kubernetes: the infra team's story (Korean article)" },
   },
 ];
 

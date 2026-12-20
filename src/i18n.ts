@@ -10,6 +10,7 @@ const dict = {
     lede: '지속 가능한 개발 문화를 통해<br />지스트 학부생들의 삶의 질을 높이는 팀!',
     navLabel: '서비스 바로가기',
     switchTo: 'English',
+    archive: '지난 글',
   },
   en: {
     title: 'INFOTEAM — Links',
@@ -18,6 +19,7 @@ const dict = {
     lede: 'A team improving the quality of life<br />of GIST undergraduates through sustainable dev culture!',
     navLabel: 'Service links',
     switchTo: '한국어',
+    archive: 'Archive',
   },
 } as const;
 
