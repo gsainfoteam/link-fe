@@ -2,6 +2,25 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
+    <!-- 첫 화면이 그려지기 전에 언어를 정해야 깜빡이지 않으므로 인라인으로 둔다 -->
+    <script>
+      (() => {
+        const valid = (v) => v === 'ko' || v === 'en';
+        // /en/ 주소는 언어가 정해져 있고, 그 밖에는 ?lang → 저장값 → 브라우저 언어 순으로 고른다
+        let lang = /^\/en(\/|$)/.test(location.pathname)
+          ? 'en'
+          : new URLSearchParams(location.search).get('lang');
+        if (!valid(lang)) {
+          try {
+            lang = localStorage.getItem('lang');
+          } catch {
+            // 저장소 접근이 막힌 환경(사생활 보호 모드 등)에서는 무시한다
+          }
+        }
+        if (!valid(lang)) lang = navigator.language.toLowerCase().startsWith('ko') ? 'ko' : 'en';
+        document.documentElement.lang = lang;
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#f6f4ef" />
     <title>INFOTEAM — 바로가기</title>
@@ -14,15 +33,17 @@
   <body>
     <main class="page">
       <header class="head">
-        <button id="lang" class="lang" type="button"></button>
+        <button id="lang" class="lang" type="button">
+          <span data-l="ko" lang="en">English</span>
+          <span data-l="en" lang="ko">한국어</span>
+        </button>
         <h1><img class="logo" src="/src/assets/logo.svg" alt="INFOTEAM" /></h1>
-        <p class="lede" data-i18n="lede">지속 가능한 개발 문화를 통해<br />지스트 학부생들의 삶의 질을 높이는 팀!</p>
+        <p class="lede"><!--i18n:lede--></p>
       </header>
-      <nav id="links" class="links" aria-label="서비스 바로가기" data-i18n-label="navLabel"></nav>
-      <section id="archive-section" class="archive" hidden>
-        <h2 id="archive-title" class="archive__title"></h2>
-        <nav id="archive" class="links"></nav>
-      </section>
+      <nav class="links" aria-label="서비스 바로가기" data-i18n-label="navLabel">
+        <!--links-->
+      </nav>
+      <!--archive-->
       <footer class="foot">© INFOTEAM</footer>
     </main>
     <script type="module" src="/src/main.ts"></script>

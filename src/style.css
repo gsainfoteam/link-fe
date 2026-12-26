@@ -67,3 +67,7 @@ h1 { margin-top: 0; line-height: 0; }
 .archive { margin-top: 28px; }
 .archive__title { margin: 0 0 10px 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
 .archive .card { opacity: .85; }
+
+/* 두 언어가 모두 HTML에 들어 있고, <html lang>에 맞는 쪽만 보여준다 */
+html[lang='ko'] [data-l='en'],
+html[lang='en'] [data-l='ko'] { display: none; }
