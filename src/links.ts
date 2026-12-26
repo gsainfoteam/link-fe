@@ -24,7 +24,7 @@ export const links: LinkItem[] = [
     description: '지글 모바일 알림 대량 발송 건의 경위와 대응',
     url: 'https://blog.gistory.me/article/3d3365ea-27df-80f2-b05e-c73a181ba78a/2026%EB%85%84%209%EC%9B%94%207%EC%9D%BC,%20%EC%A7%80%EA%B8%80%20%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%97%90%EC%84%9C%20%EB%8B%A4%EC%88%98%EC%9D%98%20%EC%95%8C%EB%A6%BC%EC%9D%B4%20%EB%B0%9C%EC%86%A1%20%EB%90%98%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4',
     icon: icon('ziggle'),
-    badge: 'UP!',
+    archived: true,
     en: { title: 'On September 7, 2026, Ziggle Mobile Sent Many Notifications', description: 'What happened with the mass notifications in Ziggle Mobile, and how we responded (Korean article)' },
   },
   {
@@ -42,7 +42,7 @@ export const links: LinkItem[] = [
     description: '인포팀 개발자들이 추천하는 GIST 근처 카페 12곳',
     url: 'https://blog.gistory.me/article/435365ea-27df-808b-a765-ce7554b757ed/%EC%9D%B8%ED%8F%AC%ED%8C%80%20%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%93%A4%EC%9D%80%20%EC%B9%B4%ED%8E%98%20%EC%96%B4%EB%94%94%EA%B0%80',
     icon: icon('cafe'),
-    badge: 'NEW',
+    archived: true,
     en: { title: 'Where to Go for Coffee, Infoteam Devs Edition', description: '12 cafés near GIST recommended by Infoteam developers (Korean article)' },
   },
   {
@@ -51,7 +51,7 @@ export const links: LinkItem[] = [
     description: '타코로 칭찬을 주고받는 인포팀 Slack 문화',
     url: 'https://blog.gistory.me/article/8d173f54-db60-41d0-914d-7adc8933873a/%ED%8F%AC%ED%8F%AC%EC%95%BC%20%F0%9F%8C%AE%ED%95%B4~%20%EC%9D%B8%ED%8F%AC%ED%8C%80%20HeyTaco%20%EB%AC%B8%ED%99%94%20%EB%8F%84%EC%9E%85%EA%B8%B0',
     icon: icon('taco'),
-    badge: 'NEW',
+    archived: true,
     en: { title: 'Giving Tacos 🌮 — Adopting HeyTaco Culture', description: 'Our Slack culture of praising each other with tacos (Korean article)' },
   },
   { id: 'ziggle', title: '지글', description: '학교 공지를 한곳에서', url: 'https://ziggle.gistory.me', icon: icon('ziggle'), en: { title: 'Ziggle', description: 'School notices in one place' } },
