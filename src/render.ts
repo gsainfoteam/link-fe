@@ -53,6 +53,7 @@ export function toEnglishPage(html: string) {
   replace(/(<html lang=")ko(")/, 'en');
   replace(/(<title>)[^<]*(<\/title>)/, dict.en.title);
   replace(meta('description'), dict.en.description);
+  replace(meta('og:url'), 'https://link.gistory.me/en/');
   replace(meta('og:title'), dict.en.title);
   replace(meta('og:description'), dict.en.ogDescription);
   replace(/(aria-label=")[^"]*(" data-i18n-label="navLabel")/, dict.en.navLabel);
