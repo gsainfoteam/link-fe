@@ -19,6 +19,15 @@ export type LinkItem = {
 
 export const links: LinkItem[] = [
   {
+    id: 'blog-ziggle-search',
+    title: '지글 검색 시간 100배 줄이기',
+    description: '평문 저장, 비정규화, pg_trgm 인덱스로 빨라진 공지 검색',
+    url: 'https://blog.gistory.me/article/3ec365ea-27df-801f-9718-c0e50b55d1cb/%EC%A7%80%EA%B8%80%20%EA%B2%80%EC%83%89%20%EC%8B%9C%EA%B0%84%20100%EB%B0%B0%20%EC%A4%84%EC%9D%B4%EA%B8%B0',
+    icon: icon('ziggle'),
+    badge: 'UP!',
+    en: { title: 'Making Ziggle Search 100x Faster', description: 'Faster notice search with plain text, denormalization and a pg_trgm index (Korean article)' },
+  },
+  {
     id: 'blog-ziggle-push',
     title: '2026년 9월 7일, 지글 모바일에서 다수의 알림이 발송 되었습니다',
     description: '지글 모바일 알림 대량 발송 건의 경위와 대응',
